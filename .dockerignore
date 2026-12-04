@@ -1,0 +1,10 @@
+.git
+.github
+.venv
+.pytest_cache
+.ruff_cache
+.resilient-scraper
+tests
+**/__pycache__
+*.jsonl
+*.csv
